@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>City Hospital</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+    </head>
+
+<body>
+                                <!-- HEADER -->
+    <header>
+        <a href="/" class="heading">City Hospital</a>
+        <a href="/">Home</a>
+        <a href="/appointment">Appointment</a>
+        <a href="/contact">Contact</a>
+        <a href="/departments">Departments</a>
+        <a href="/doctors">Doctors</a>
+        <a href="/register">Register</a>
+    </header>
+
+
+
+
+
+                                <!-- MAIN -->
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Welcome to City Hospital</h1>
+         <p>Your health is our priority. Caring for you with trust and professionalism.</p>
+
+         <div class="hero-buttons">
+            <a class="btn" href="/register">Register</a>
+            <a class="btn" href="/appointment">Book</a>
+         </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+     <section class="about">
+            <h2>About Us</h2>
+            <p class="para">City Hospital provides high-quality healthcare services with experienced doctors and state-of-the-art facilities.</p>
+            <p class="para">Our mission is to ensure every patient receives personalized care.</p>
+        </section>
+
+
+    <!-- QUICK LINK SECTION -->
+     <section class="quick-links">
+
+        <div class="card dept">
+           
+            <h3>Departments</h3>
+             <p>Explore the medical departments and services we offer.</p>
+             <a href="/departments" class="btn-card">View Departments</a>
+        </div>
+
+        <div class="card doc">
+          
+                <h3>Doctors</h3>
+                <p>Meet our experienced team of medical specialists.</p>
+                <a href="/doctors" class="btn-card">View Doctors</a>
+            </div>
+
+        <div class="card app">
+            
+                <h3>Appointments</h3>
+                <p>Book an appointment quickly and easily.</p>
+                <a href="/appointment" class="btn-card">Book Now</a>
+            </div>
+     </section>
+</main>
+
+
+
+                                <!-- FOOTER -->
+    <footer>
+        <p> © 2026 City Hospital. All Rights Reserved.</p>
+    </footer>
+
+
+</body>
+
+
+</html>
